@@ -11,7 +11,7 @@
     "symbol": "BNBUSDT"
   },
   "BTCUSDT": {
-    "active_stop": 44183.80517195767,
+    "active_stop": 44550.42910714285,
     "entry_price": 48283.838574999994,
     "entry_time": "2026-12-09",
     "frame": "Daily",
@@ -20,16 +20,5 @@
     "status": "open",
     "stop_type": "310",
     "symbol": "BTCUSDT"
-  },
-  "ETHUSDT": {
-    "active_stop": 1416.8049007936506,
-    "entry_price": 1470.2464499999999,
-    "entry_time": "2026-12-09",
-    "frame": "Daily",
-    "id": "ETHUSDT-2026-12-09",
-    "signal_type": "ENTRY",
-    "status": "open",
-    "stop_type": "310",
-    "symbol": "ETHUSDT"
   }
 }
