@@ -1,6 +1,6 @@
 {
   "ADAUSDT": {
-    "active_stop": 0.1271767,
+    "active_stop": 0.1296502,
     "entry_price": 0.12289647499999999,
     "entry_time": "2026-12-17",
     "frame": "Daily",
@@ -11,7 +11,7 @@
     "symbol": "ADAUSDT"
   },
   "DOGEUSDT": {
-    "active_stop": 0.0466182,
+    "active_stop": 0.048694,
     "entry_price": 0.04809995,
     "entry_time": "2026-12-18",
     "frame": "Daily",
