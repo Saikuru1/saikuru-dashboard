@@ -9,16 +9,5 @@
     "status": "open",
     "stop_type": "310",
     "symbol": "ADAUSDT"
-  },
-  "DOGEUSDT": {
-    "active_stop": 0.048694,
-    "entry_price": 0.04809995,
-    "entry_time": "2026-12-18",
-    "frame": "Daily",
-    "id": "DOGEUSDT-2026-12-18",
-    "signal_type": "ENTRY",
-    "status": "open",
-    "stop_type": "310",
-    "symbol": "DOGEUSDT"
   }
 }
